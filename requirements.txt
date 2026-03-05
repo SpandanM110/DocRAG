@@ -1,0 +1,32 @@
+# PDF Processing & ETL
+pdfplumber>=0.10.0
+pymupdf>=1.23.0
+pandas>=2.0.0
+
+# Vector Store & Embeddings (fully local)
+faiss-cpu>=1.7.4
+sentence-transformers>=2.2.2
+
+# LLM & Agent Framework
+langchain>=0.1.0
+langchain-openai>=0.0.5
+langchain-community>=0.0.20
+langgraph>=0.0.20
+
+# Alternative LLM providers (install what you need)
+langchain-ollama>=0.2.0        # Ollama - free, no API key
+langchain-google-genai>=2.0.0  # Gemini - free tier
+langchain-groq>=0.2.0         # Groq - free tier
+langchain-anthropic>=0.2.0    # Claude - free tier
+
+# Backend
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+httpx>=0.26.0
+
+# Optional: for table extraction (camelot - requires ghostscript)
+# camelot-py[cv]>=0.11.0

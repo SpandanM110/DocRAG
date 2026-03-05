@@ -1,0 +1,25 @@
+# Environment
+venv/
+.venv/
+.env
+.env.local
+
+# Data and artifacts
+data/
+faiss_index/
+execution_logs/
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
